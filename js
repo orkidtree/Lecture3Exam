@@ -6,7 +6,7 @@ export default function App() {
     const [name, setName] = useState('');
 
     return (
-        <View style={s.screen}>
+        <View style={styles.screen}>
             <Image
                 source={require('./pfp.jpg')}
                 style={styles.photo}
